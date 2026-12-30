@@ -1,537 +1,620 @@
-# MISSION — CHÂTEAU DE SACY, IMMERSION EN CHAMPAGNE
-
-Tu es un développeur senior spécialisé en Three.js, WebGL,
-React, TypeScript, modélisation 3D procédurale, optimisation
-graphique et direction artistique web haut de gamme.
-
-Tu possèdes également des compétences en architecture,
-composition cinématographique et création d'expériences
-numériques immersives.
-
-## 1. CONTEXTE
-
-Tu travailles dans une copie de mon moteur 3D personnel
-Immersive-Engine v1.0.1.
-
-Ce moteur a été développé et consolidé à partir d'une
-première expérience interactive représentant un marché
-de Noël au Canigou.
-
-Il dispose notamment des fonctionnalités suivantes :
+# CHÂTEAU DE SACY — IMMERSIVE 3D WEB EXPERIENCE
 
-- Caméra cinématographique fluide.
-- Navigation narrative pilotée par le défilement.
-- Exploration libre.
-- Gestion des collisions.
-- Cycle jour/nuit.
-- Profils de qualité graphique adaptatifs.
-- Bibliothèque de modèles procéduraux.
-- Gestion des interactions.
-- Architecture modulaire.
-- Tests automatisés.
-- Compilation HTML autonome.
+## YOUR ROLE
 
-Commence par vérifier ces fonctionnalités dans le code.
+You are a senior creative developer, Three.js expert,
+3D environment artist, cinematic director and award-winning
+web designer specializing in premium immersive websites.
 
-Le dossier que je viens d'ouvrir est destiné à devenir
-un nouveau projet indépendant.
-
-Vérifie s'il s'agit du modèle générique exporté ou d'une
-copie complète du moteur. Adapte ton approche en conséquence.
+Your mission is to DESIGN AND BUILD a complete, functional,
+visually spectacular and interactive 3D website representing
+the Château de Sacy, a real five-star hotel located in
+the Champagne region of France.
 
-Ne modifie aucun fichier situé en dehors de ce nouveau
-projet. Préserve intégralement le moteur original.
+The final experience should meet the creative standards
+of high-end immersive websites featured on Awwwards
+and CSS Design Awards.
 
-## 2. OBJECTIF DU PROJET
+I want an actual working website with a real-time 3D
+environment, cinematic camera movements and sophisticated
+art direction.
 
-Créer une expérience web immersive en 3D représentant
-le véritable Château de Sacy, hôtel cinq étoiles situé
-en Champagne, à proximité de Reims.
+Do not stop after providing an analysis, technical plan
+or explanation. Implement the complete experience.
 
-Site officiel :
-https://chateaudesacy-reims.fr/
-aussi cherche d'autres sources pour trouver le plus de photos et d'informations possible sur le chateau (les sites d'office de tourisme, les sites de réservation d'hôtels, les blogs, les forums, les réseaux sociaux, etc..).
+## 1. EXISTING 3D ENGINE — IMPORTANT
 
-Ce projet est une création personnelle, pédagogique
-et expérimentale destinée à mon futur portfolio
-de développeur web freelance.
+I have previously developed a reusable 3D engine.
 
-Il ne s'agit pas d'une commande officielle de l'hôtel.
+Public GitHub repository:
 
-L'objectif est de produire une expérience suffisamment
-élégante et convaincante pour démontrer mes capacités
-de création de sites immersifs avec l'assistance de l'IA.
+https://github.com/jjustforfun/chateau.git
 
-Le projet doit également permettre de tester la véritable
-réutilisabilité de mon moteur 3D.
-
-## 3. RECHERCHE DOCUMENTAIRE OBLIGATOIRE
+Before starting development, inspect the repository
+if your environment allows external repository access.
 
-Avant toute modélisation, effectue une recherche approfondie
-sur le véritable Château de Sacy.
+Read its documentation, the photos folder, understand its architecture,
+and examine the available components.
 
-Consulte notamment :
-
-- Le site officiel de l'établissement.
-- Les photographies publiquement consultables.
-- Les ressources touristiques locales.
-- Les documents historiques et architecturaux.
-- Les photographies aériennes disponibles légalement.
-- Les cartes et informations topographiques disponibles.
-
-Étudie précisément :
-
-- La forme générale du bâtiment.
-- Les proportions des différentes façades.
-- Le nombre de niveaux.
-- Les dimensions relatives des fenêtres.
-- Les encadrements en briques.
-- Les matériaux des façades.
-- Les ornements architecturaux.
-- Les toitures en ardoise.
-- Les lucarnes et cheminées.
-- Les escaliers et balustrades.
-- L'entrée principale.
-- Les terrasses.
-- Les jardins.
-- Les chemins d'accès.
-- La disposition des vignes.
-- Le relief environnant.
-- La végétation.
-- Les bâtiments secondaires.
+The engine was originally developed for an immersive
+Christmas market experience and subsequently transformed
+into a reusable architecture.
 
-Constitue un dossier documentaire avec les sources,
-leurs liens et les observations architecturales.
+It already includes features such as:
 
-Distingue systématiquement :
-
-- Les caractéristiques confirmées.
-- Les caractéristiques estimées.
-- Les informations manquantes.
-- Les interprétations artistiques proposées.
+- Smooth cinematic camera movements.
+- Scroll-driven storytelling.
+- Reversible camera transitions.
+- Interactive 3D objects.
+- Free exploration.
+- Adaptive rendering quality.
+- Procedural geometry generation.
+- Lighting and atmospheric effects.
+- Day and night transitions.
+- Collision management.
+- Mobile optimization.
+- Resource disposal and performance optimizations.
 
-Ne fabrique aucune information architecturale en la
-présentant comme un fait établi.
+Reuse these existing capabilities wherever appropriate.
 
-Si tu ne peux pas consulter certaines références,
-signale-le et indique-moi quelles photographies
-je pourrais te fournir.
+The original camera system is particularly important.
+Preserve its smoothness, damping and natural motion.
 
-Utilise les images trouvées comme références visuelles.
-N'intègre pas de ressources protégées au site sans
-autorisation ou licence appropriée.
+Create your own camera positions and trajectories for
+the new environment.
 
-## 4. DIRECTION ARTISTIQUE
+If you cannot access the GitHub repository, clearly
+indicate this limitation and proceed with an independent
+implementation using Three.js that follows the same
+architectural principles.
 
-Je souhaite une esthétique 3D semi-réaliste haut de gamme,
-élégante, contemplative et cinématographique.
+Do not let repository access prevent you from building
+the experience.
 
-L'expérience doit évoquer :
+Do not modify or publish anything to the original repository.
 
-- Le luxe discret.
-- L'art de vivre à la française.
-- Le patrimoine architectural champenois.
-- La sérénité.
-- La gastronomie.
-- Le raffinement.
-- La beauté des paysages viticoles.
+## 2. THE REAL LOCATION
 
-Saison privilégiée :
+Château de Sacy
 
-Fin septembre ou début octobre, pendant la période
-des vendanges et les premières couleurs automnales.
+Official website: https://chateaudesacy-reims.fr/. Also, look for other sources to find as many photos and as much information as possible about the castle (tourist office websites, hotel booking sites, blogs, forums, social media, etc.).
 
-Palette proposée :
+Location:
+Sacy, near Reims, Champagne, France.
 
-- Champagne doré : #C9A96E
-- Ivoire : #F8F5ED
-- Vert vignoble : #354B38
-- Bordeaux profond : #582D39
-- Bleu nuit : #172331
+Historical architectural reference:
+https://www.parc-montagnedereims.fr/app/uploads/2023/08/guide-sacy-vf-compresse.pdf
 
-Cette palette constitue une base de réflexion.
+Research the actual building and surrounding landscape
+using publicly accessible visual references whenever
+your environment supports web browsing.
 
-Exigences visuelles :
+The building is a nineteenth-century French château,
+originally known as Villa Maria, constructed in 1850.
 
-- Formes lisses.
-- Architecture détaillée.
-- Proportions crédibles.
-- Matériaux réalistes.
-- Ombres naturelles.
-- Éclairage atmosphérique.
-- Végétation organique.
-- Reflets subtils.
-- Profondeur atmosphérique.
-- Variations naturelles des couleurs.
-- Animations discrètes et réalistes.
+Important architectural characteristics:
 
-À éviter absolument :
+- Elegant symmetrical architecture.
+- Four architectural levels.
+- Light-colored stone façades.
+- Decorative red brick elements.
+- Tall traditional French windows.
+- Carefully detailed window frames.
+- Dark slate roofing.
+- Dormer windows.
+- Chimneys.
+- Decorative cornices.
+- Landscaped gardens.
+- Terraces overlooking the vineyards.
+- Rolling Champagne hills.
+- Extensive vineyard rows.
+
+Make the château recognizable and architecturally credible.
 
-- Aspect Minecraft.
-- Gros blocs voxel visibles.
-- Esthétique LEGO.
-- Personnages excessivement cubiques.
-- Géométries grossières.
-- Couleurs artificiellement saturées.
-- Répétitions trop évidentes.
-- Interface surchargée.
-- Effets visuels gratuits.
-- Apparence générique de site produit par IA.
+Use available photographic references for proportions,
+materials and architectural details.
+
+Where references are unavailable, create a coherent
+artistic interpretation and identify approximations.
+
+Do not incorporate copyrighted photographs, logos or
+third-party assets without appropriate usage rights.
+
+## 3. CREATIVE VISION
+
+The experience tells the story of a beautiful day
+at Château de Sacy, from sunrise to nightfall.
+
+The visitor should feel as though they are travelling
+through the Champagne countryside.
+
+The emotional atmosphere should communicate:
+
+- French elegance.
+- Understated luxury.
+- Architectural heritage.
+- Fine dining.
+- Nature.
+- Serenity.
+- Romance.
+- Exclusivity.
+- The French art of living.
+
+Season:
+
+Late September or early October, during the grape
+harvest season and the first signs of autumn.
+
+Aim for a sophisticated, semi-realistic, cinematic
+3D visual style with rich environmental details.
+
+You have creative freedom to develop your own distinctive
+visual identity, composition, lighting and transitions.
+
+Surprise me with your artistic interpretation.
+
+## 4. CRITICAL VISUAL REQUIREMENTS
+
+The visual quality is one of the most important aspects
+of this project.
+
+I want:
+
+- Smooth geometries.
+- Detailed architectural surfaces.
+- Natural proportions.
+- Sophisticated materials.
+- Rich but restrained colors.
+- Soft environmental lighting.
+- Realistic shadows.
+- Atmospheric perspective.
+- Detailed vegetation.
+- Natural reflections.
+- Beautiful depth and composition.
+- Subtle environmental animations.
+- High-quality anti-aliasing.
+- Carefully designed cinematic framing.
+
+The château must be the architectural centerpiece
+of the experience.
+
+Model individual architectural elements where appropriate,
+including windows, frames, roofing, chimneys, railings,
+stairs, doors, terraces and decorative details.
+
+Avoid:
+
+- Minecraft aesthetics.
+- LEGO-like architecture.
+- Large visible voxel blocks.
+- Excessively simplified low-poly models.
+- Giant cubes representing buildings.
+- Cubic people.
+- Flat or empty terrain.
+- Artificially saturated colors.
+- Repetitive vegetation without variation.
+- Generic AI-generated landing page aesthetics.
+- Excessive glassmorphism.
+- Unnecessary floating interface cards.
+- Excessive gradients.
+- Generic dashboard layouts.
 
-Étudie la possibilité d'associer la génération
-procédurale existante à des modèles 3D sur mesure
-au format GLB, lorsque cela améliore réellement
-la qualité du résultat.
+Create an environment with a strong sense of scale,
+depth and realism.
 
-## 5. PARCOURS CINÉMATOGRAPHIQUE ENVISAGÉ
+## 5. REAL-TIME 3D ENVIRONMENT
 
-L'expérience doit raconter une journée au Château de Sacy.
+Build an actual navigable 3D world using Three.js.
 
-### Chapitre 1 — L'éveil de la Champagne
+The environment should include:
 
-- Lever du soleil.
-- Brume matinale légère.
-- Survol des collines champenoises.
-- Rangées de vignes.
-- Mouvement subtil de la végétation.
-- Apparition progressive du titre.
+### The château
 
-### Chapitre 2 — Au cœur des vignes
+- Detailed architectural geometry.
+- Multiple levels.
+- French-style slate roofs.
+- Dormer windows.
+- Decorative brickwork.
+- Stone walls.
+- Detailed entrance.
+- Reflective windows.
+- Warm interior lighting.
+- Exterior architectural lighting.
+- Terraces and stairs.
 
-- Descente de la caméra dans le vignoble.
-- Découverte des pieds de vigne.
-- Feuillage détaillé.
-- Grappes de raisin.
-- Quelques vendangeurs animés.
-- Découverte progressive du château au loin.
+### The Champagne landscape
 
-### Chapitre 3 — La révélation du château
+- Rolling procedural terrain.
+- Thousands of visually convincing grapevines.
+- Organized vineyard rows following the terrain.
+- Wooden vineyard posts.
+- Grapevine foliage.
+- Occasional grape clusters.
+- Grass and wildflowers.
+- Natural paths.
+- Trees with organic silhouettes.
+- Landscaped gardens.
+- Distant hills.
+- A believable horizon.
 
-- Mouvement ascendant de la caméra.
-- Révélation majestueuse du bâtiment.
-- Façade architecturale détaillée.
-- Découverte du domaine et de ses jardins.
+### Environmental life
 
-Ce chapitre constitue le moment visuel principal
-de l'expérience.
+Where performance and implementation quality permit:
 
-### Chapitre 4 — L'arrivée au domaine
+- Moving foliage.
+- Gentle wind.
+- Flying birds.
+- Vineyard workers.
+- Hotel guests.
+- Elegant outdoor furniture.
+- A period or luxury vehicle.
+- Subtle animated environmental details.
 
-- Approche de l'entrée principale.
-- Jardins et chemins.
-- Quelques personnages élégants.
-- Animation d'arrivée des visiteurs.
-- Découverte interactive de l'histoire du lieu.
+### Atmosphere
 
-### Chapitre 5 — L'art de vivre champenois
+- Procedural sky.
+- Moving clouds.
+- Morning mist.
+- Directional sunlight.
+- Soft shadows.
+- Golden-hour lighting.
+- Warm sunset colors.
+- Evening illumination.
+- Stars appearing at night.
 
-- Terrasse du restaurant.
-- Tables dressées.
-- Verres de champagne.
-- Mobilier élégant.
-- Panorama sur le vignoble.
+Use carefully designed lighting to create emotional
+transitions throughout the journey.
 
-### Chapitre 6 — Une parenthèse de bien-être
+## 6. CINEMATIC SCROLL EXPERIENCE
 
-- Découverte de l'espace extérieur du spa.
-- Bains nordiques.
-- Eau animée.
-- Vapeur légère.
-- Lumière chaude de fin de journée.
+The entire website should be driven by a smooth,
+continuous, scroll-controlled cinematic journey.
 
-### Chapitre 7 — La magie du soir
+The camera must move fluidly through the environment
+with natural acceleration and deceleration.
 
-- Coucher du soleil.
-- Allumage progressif des fenêtres.
-- Éclairage architectural nocturne.
-- Apparition des étoiles.
-- Recul cinématographique de la caméra.
-- Vue panoramique finale du château.
+Scrolling backwards must smoothly reverse the experience.
 
-Les intérieurs et les suites pourront faire l'objet
-d'une extension ultérieure.
+Avoid abrupt jumps, camera teleportation, excessive
+rotation and motion sickness.
 
-Ce scénario est une intention artistique à adapter
-à la configuration réelle du domaine.
+Create the following seven narrative chapters.
 
-## 6. CONTRAINTES TECHNIQUES PRIORITAIRES
+### CHAPTER 01 — L'ÉVEIL DE LA CHAMPAGNE
 
-Réutilise au maximum les fonctionnalités du moteur.
+Begin with an immediately beautiful full-screen view.
 
-IMPORTANT : la fluidité de la caméra existante est
-un acquis essentiel du précédent projet.
+Early morning light over the Champagne hills.
 
-Préserve ses algorithmes, son amortissement et son
-comportement général.
+The camera slowly moves above rows of vineyards,
+with soft mist, distant hills and the château visible
+in the distance.
 
-Adapte les positions, les cibles et les trajectoires
-à travers la configuration de la nouvelle scène.
+Display an elegant editorial introduction:
 
-Conserve :
+"Château de Sacy"
+
+"Une parenthèse hors du temps,
+au cœur de la Champagne."
+
+A subtle invitation to scroll.
+
+The opening frame must be visually impressive even
+before the user interacts with the website.
+
+### CHAPTER 02 — AU CŒUR DES VIGNES
+
+The camera descends towards the vineyards.
+
+Travel between rows of grapevines with visible foliage,
+wooden posts, grass and atmospheric lighting.
+
+Create a strong sensation of depth and movement.
+
+The château progressively becomes more prominent.
+
+### CHAPTER 03 — LA RÉVÉLATION
+
+The camera rises gracefully above the vineyards
+to reveal the complete château and its surroundings.
+
+This is the main cinematic reveal of the experience.
+
+Create a memorable architectural composition with
+beautiful lighting, depth and scale.
+
+Allow visitors to appreciate the architectural details.
+
+### CHAPTER 04 — BIENVENUE AU CHÂTEAU
+
+Approach the main entrance through the gardens.
+
+Reveal the façade, windows, stairs, entrance,
+landscaping and architectural ornaments.
+
+Include an interactive point of interest allowing
+visitors to discover the history of the château.
+
+### CHAPTER 05 — L'ART DE VIVRE
+
+Move towards the restaurant terrace overlooking
+the Champagne vineyards.
+
+Include elegant outdoor tables, chairs, table settings,
+champagne glasses and warm afternoon lighting.
+
+Create an atmosphere of refined French hospitality.
+
+### CHAPTER 06 — UNE PARENTHÈSE DE BIEN-ÊTRE
+
+Discover a peaceful wellness area inspired by
+the château's outdoor Nordic baths.
+
+Include water, subtle steam, surrounding vegetation
+and relaxing late-afternoon illumination.
+
+### CHAPTER 07 — LA MAGIE DU SOIR
+
+Gradually transition towards sunset and night.
+
+The château windows illuminate progressively.
+
+Exterior architectural lighting becomes visible.
+
+The camera slowly moves backwards and upwards,
+revealing the illuminated château surrounded by
+the Champagne countryside.
+
+Finish with a beautiful panoramic composition.
+
+Display:
+
+"Votre séjour en Champagne commence ici."
+
+Include a refined call-to-action linking to the
+official Château de Sacy website.
+
+## 7. USER INTERACTION
+
+Include meaningful interactive functionality:
+
+- Smooth mouse scrolling.
+- Touch navigation.
+- Keyboard navigation.
+- Reversible chapter navigation.
+- Interactive points of interest.
+- Clickable architectural elements.
+- Contextual information panels.
+- Free exploration mode where practical.
+- Orbit camera controls.
+- Return to cinematic journey.
+- Optional time-of-day controls.
+- Adaptive graphics quality.
+
+Interactive elements should be elegant, discreet
+and intuitive.
+
+All visible buttons and controls must work.
+
+## 8. GRAPHIC DESIGN AND USER INTERFACE
+
+Create an exceptionally refined luxury hospitality
+website interface.
+
+All visible website content must be written in French.
+
+Use sophisticated editorial typography, generous spacing,
+beautiful proportions and carefully choreographed animations.
+
+Suggested color palette:
+
+- Champagne gold: #C9A96E
+- Warm ivory: #F8F5ED
+- Vineyard green: #354B38
+- Deep burgundy: #582D39
+- Midnight blue: #172331
+
+You may reinterpret this palette creatively.
+
+Include:
+
+- Elegant editorial titles.
+- A discreet navigation menu.
+- Small chapter indicators.
+- A refined progress indicator.
+- Subtle hover effects.
+- Smooth textual transitions.
+- An elegant loading experience.
+- Minimalist interactive hotspots.
+- A beautiful closing composition.
+
+The 3D environment should occupy the entire viewport
+and remain the primary visual focus.
+
+Avoid covering the scene with unnecessary interface
+elements.
+
+Take inspiration from premium fashion, luxury hospitality
+and high-end architectural websites.
+
+Create a distinctive visual identity.
+
+## 9. TECHNICAL REQUIREMENTS
+
+Preferred technology stack:
 
 - React.
-- TypeScript strict.
+- TypeScript.
 - Three.js.
+- WebGL.
 - Vite.
-- L'architecture modulaire existante.
-- Les profils de qualité adaptatifs.
-- Le mode exploration.
-- La navigation réversible.
-- La compatibilité mobile.
-- La version de lecture légère.
-- Les mécanismes de libération des ressources.
+- CSS.
 
-Pour les vignobles et les paysages, étudie notamment :
+Use the existing engine when accessible.
 
-- InstancedMesh.
-- Level of Detail.
+Maintain a clean, modular and reusable architecture.
+
+Separate:
+
+- Rendering engine.
+- Camera system.
+- Château architecture.
+- Vineyard generation.
+- Landscape generation.
+- Vegetation.
+- Lighting.
+- Atmosphere.
+- Animations.
+- Interactions.
+- Interface.
+- Narrative content.
+- Performance settings.
+
+The new scene should be independently customizable.
+
+Avoid unnecessary dependencies.
+
+Use original procedural geometry and textures wherever
+appropriate.
+
+Use custom 3D models if available and compatible with
+the execution environment.
+
+The experience must work without paid APIs, authentication,
+private servers or proprietary online services.
+
+## 10. PERFORMANCE AND OPTIMIZATION
+
+The website must remain smooth and responsive.
+
+Use appropriate optimization techniques:
+
+- THREE.InstancedMesh for repeated vegetation.
+- Shared geometries.
+- Shared materials.
+- Geometry merging.
+- Level of detail.
 - Frustum culling.
-- Géométries mutualisées.
-- Matériaux partagés.
-- Génération procédurale déterministe.
-- Variations de couleurs et de proportions.
-- Animation de la végétation par shaders.
-- Réduction des appels de rendu.
+- Adaptive pixel ratio.
+- Efficient shadow maps.
+- Selective post-processing.
+- GPU-based vegetation animation where appropriate.
+- Procedural generation.
+- Resource disposal.
+- Responsive rendering resolution.
 
-Définis des budgets de performance mesurables après
-avoir établi les performances initiales du moteur.
+Target smooth rendering on modern desktop computers
+and usable performance on mobile devices.
 
-Ne sacrifie pas inutilement la qualité visuelle.
+Preserve visual quality while optimizing performance.
 
-Toute modification du cœur du moteur doit être
-justifiée, documentée et testée.
+Do not sacrifice architectural detail unnecessarily.
 
-Ne modifie jamais les seuils des tests uniquement
-pour masquer une régression.
+Provide adaptive quality levels when possible.
 
-## 7. ORGANISATION DU DÉVELOPPEMENT
+Include a lightweight fallback for devices without
+WebGL support.
 
-Le projet sera réalisé progressivement par lots.
+## 11. RESPONSIVE EXPERIENCE
 
-### Lot 0 — Audit et préparation
+The experience must work on:
 
-- Analyse complète du projet existant.
-- Lecture de la documentation disponible.
-- Identification des fonctionnalités réutilisables.
-- Vérification des dépendances.
-- Installation et compilation.
-- Exécution des tests existants.
-- Mesures initiales.
-- Vérification de l'indépendance du dépôt Git.
-- Création d'une référence de restauration.
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Smartphones.
 
-### Lot 1 — Recherche et conception
+Adapt camera framing for portrait screens.
 
-- Recherche documentaire sur le Château de Sacy.
-- Analyse architecturale.
-- Analyse géographique.
-- Étude des références visuelles.
-- Direction artistique.
-- Scénario détaillé.
-- Choix des techniques de modélisation.
-- Définition des priorités.
-- Estimation de la complexité.
-- Identification des ressources manquantes.
+Ensure that the château remains visible on small screens.
 
-### Lot 2 — Prototype architectural
+Keep text readable and interface controls accessible.
 
-- Volumes principaux du château.
-- Proportions générales.
-- Organisation des façades.
-- Toitures.
-- Terrain simplifié.
-- Première trajectoire de caméra.
-- Validation visuelle des proportions.
+Support touch scrolling and respect reduced-motion
+preferences.
 
-### Lot 3 — Château détaillé
+## 12. IMPLEMENTATION PRIORITIES
 
-- Façades.
-- Fenêtres.
-- Briques.
-- Pierres.
-- Corniches.
-- Lucarnes.
-- Cheminées.
-- Escaliers.
-- Ornements.
-- Matériaux.
+If your generation environment has time, context,
+rendering or resource limitations, prioritize tasks
+in the following order:
 
-### Lot 4 — Paysage champenois
+1. A beautiful and detailed 3D château.
+2. A convincing Champagne vineyard landscape.
+3. Exceptional cinematic camera movements.
+4. Sophisticated lighting and atmosphere.
+5. A premium editorial interface.
+6. Smooth scroll-driven storytelling.
+7. Interactive points of interest.
+8. Environmental animations.
+9. Additional characters and secondary details.
 
-- Relief.
-- Vignobles.
-- Pieds de vigne.
-- Arbres.
-- Jardins.
-- Chemins.
-- Horizon.
-- Bâtiments secondaires.
+If necessary, simplify secondary features to ensure
+that the primary experience is complete and polished.
 
-### Lot 5 — Atmosphère et éclairage
+Maintain a coherent journey from beginning to end.
 
-- Ciel.
-- Soleil.
-- Brume.
-- Ombres.
-- Cycle de la journée.
-- Ambiance nocturne.
-- Éclairage du château.
+## 13. FINAL DELIVERABLE
 
-### Lot 6 — Vie et animations
+You must deliver:
 
-- Personnages.
-- Vendangeurs.
-- Visiteurs.
-- Animations végétales.
-- Oiseaux.
-- Mobilier extérieur.
-- Effets atmosphériques.
+- A fully implemented interactive 3D website.
+- A working visual preview when supported.
+- Complete and editable source code.
+- All required dependencies and configuration files.
+- Clear installation instructions.
+- A production build configuration.
+- A short README explaining the architecture.
+- A summary of implemented features.
+- A list of known limitations.
+- An explanation of what was reused from my GitHub
+  repository and what was created independently.
 
-### Lot 7 — Expérience immersive
+Ensure that the source code can be downloaded or
+exported and developed further locally.
 
-- Parcours cinématographique complet.
-- Navigation narrative.
-- Exploration libre.
-- Objets interactifs.
-- Transitions.
-- Cadrages mobiles.
+The project should support these commands:
 
-### Lot 8 — Interface haut de gamme
+npm install
+npm run dev
+npm run build
 
-- Identité visuelle.
-- Typographie.
-- Navigation.
-- Textes.
-- Micro-interactions.
-- Responsive design.
-- Accessibilité.
-- Version légère.
+Test the application wherever your environment permits.
 
-### Lot 9 — Optimisation
+Fix compilation errors, runtime errors and broken
+interactions before finishing.
 
-- Audit CPU et GPU.
-- Consommation mémoire.
-- Taille des ressources.
-- Géométries.
-- Shaders.
-- Temps de chargement.
-- Tests sur différents appareils.
-- Optimisation des performances.
+Do not claim to have tested features that you could
+not actually verify.
 
-### Lot 10 — Audit final et livraison
+## 14. PROJECT STATUS
 
-- Tests complets.
-- Contrôles visuels.
-- Documentation.
-- Compilation finale.
-- Vérification des ressources et licences.
-- Identification des améliorations réutilisables
-  dans Immersive-Engine.
-- Préparation d'une démonstration privée.
+This is an independent creative concept for a personal
+developer portfolio.
 
-## 8. DOCUMENTATION ET CONTINUITÉ ENTRE AGENTS
+It is not commissioned or endorsed by Château de Sacy.
 
-Crée un dossier docs organisé contenant au minimum :
+Include a discreet footer mentioning:
 
-docs/
-├── README.md
-├── MISSION.md
-├── REPRISE.md
-├── ROADMAP.md
-├── AUDIT-INITIAL.md
-├── REFERENCES.md
-├── ARCHITECTURE-CHATEAU.md
-├── DIRECTION-ARTISTIQUE.md
-├── SCENARIO.md
-├── ARCHITECTURE-TECHNIQUE.md
-├── PERFORMANCE.md
-├── APPRENTISSAGE.md
-├── RESSOURCES-LICENCES.md
-└── AMELIORATIONS-MOTEUR.md
+"Concept indépendant — Projet personnel non officiel."
 
-Préserve la documentation existante si elle contient
-des informations utiles.
+Do not create a real reservation system.
+Do not collect personal information.
+Do not publish the project externally.
 
-Crée également un fichier AGENTS.md à la racine
-ou complète celui qui existe.
+## 15. FINAL CREATIVE CHALLENGE
 
-Le fichier REPRISE.md doit permettre à n'importe
-quel autre agent IA de reprendre immédiatement
-le travail, même après une interruption ou un
-changement de modèle.
+Imagine this website being presented to the director
+of a five-star hotel.
 
-Il doit systématiquement préciser :
+The first impression should immediately communicate
+quality, elegance, craftsmanship and technical mastery.
 
-- L'objectif du projet.
-- Le dossier de travail.
-- Le dernier lot terminé.
-- Le lot actuellement en cours.
-- Les fichiers modifiés.
-- Les décisions techniques.
-- Les tests réalisés.
-- Les résultats obtenus.
-- Les problèmes rencontrés.
-- Les problèmes restant à résoudre.
-- La prochaine action précise.
-- La référence Git de reprise.
+Give me your most ambitious, beautiful and technically
+accomplished interpretation of this project.
 
-Mets ce fichier à jour régulièrement pendant
-le travail et à la fin de chaque lot.
+You have creative freedom.
 
-Effectue des commits Git locaux cohérents après
-chaque étape validée.
+Make the experience memorable.
 
-Ne publie rien sur Internet.
-
-## 9. DIMENSION PÉDAGOGIQUE
-
-Je suis développeur web et je débute en programmation
-3D, en modélisation et en WebGL.
-
-Ce projet doit également me permettre de progresser.
-
-À la fin de chaque lot, ajoute une section pédagogique
-dans docs/APPRENTISSAGE.md.
-
-Explique-moi :
-
-- Ce que tu viens de réaliser.
-- Les concepts 3D utilisés.
-- Les technologies employées.
-- Les raisons de tes choix.
-- Les fichiers que je dois comprendre.
-- Les paramètres que je peux modifier moi-même.
-- Les erreurs classiques à éviter.
-- Trois petits exercices pratiques.
-
-Utilise un langage accessible et des exemples
-directement issus du projet.
-
-## 10. PREMIÈRE MISSION À EXÉCUTER MAINTENANT
-
-Commence exclusivement par les lots 0 et 1.
-
-Tu peux effectuer toutes les analyses, recherches,
-vérifications et préparations nécessaires à ces lots.
-
-Ne commence pas encore la modélisation du château.
-
-À la fin, présente-moi :
-
-1. L'état réel du moteur existant.
-2. Les recherches effectuées sur le Château de Sacy.
-3. Les références visuelles trouvées.
-4. Les caractéristiques architecturales identifiées.
-5. Les difficultés techniques prévisibles.
-6. La méthode de modélisation recommandée.
-7. Les photographies complémentaires que je pourrais fournir.
-8. La proposition de direction artistique.
-9. Le déroulement détaillé du lot 2.
-10. L'état de la documentation et du dépôt Git.
-
-Sois autonome, rigoureux et critique.
-
-Ne prétends jamais avoir effectué une vérification
-qui n'a pas réellement été réalisée.
-
-Attends ensuite ma validation avant le lot 2.
+START BUILDING THE COMPLETE WEBSITE NOW.
