@@ -1,0 +1,34 @@
+{
+  "name": "immersive-engine-modele",
+  "private": true,
+  "version": "1.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode template",
+    "dev:template": "vite --mode template",
+    "build": "vite build --mode template",
+    "build:template": "vite build --mode template",
+    "test": "node --experimental-transform-types --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --mode template"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "5.1.1",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}

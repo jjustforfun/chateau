@@ -1,0 +1,111 @@
+:root {
+  font: 16px/1.5 system-ui, sans-serif;
+  --edge: clamp(24px, 5vw, 96px);
+  --sun: #ffda84;
+  --ink: #123f41;
+  --paper: #fffaf0;
+}
+* { box-sizing: border-box }
+button, a { color: inherit; font: inherit; font-weight: 700; cursor: pointer; touch-action: manipulation }
+button { background: none; padding: 0; border: 0 }
+button:disabled { cursor: progress }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--sun); outline-offset: 4px }
+a { text-underline-offset: 4px }
+button:hover, a:hover { color: var(--sun) }
+h1, h2 { font: normal clamp(56px, 6.7vw, 130px)/0.98 Georgia, serif; letter-spacing: -0.05em; margin: 0.22em 0 }
+p { font-size: clamp(16px, 1.3vw, 21px); margin: 0 0 1.4em; text-wrap: pretty }
+.tour { color: var(--paper) }
+canvas, .shade { position: fixed; inset: 0; width: 100%; height: 100% }
+.track, .shade, article { pointer-events: none }
+.track > div, .track > div > div { height: 100svh }
+.track { padding-bottom: max(0px, 100dvh - 100svh) }
+.shade {
+  background: linear-gradient(90deg, #051f29c9, #072c354d 38%, transparent 62%),
+    linear-gradient(#052a386b, transparent 26%, transparent 68%, #031e27bd);
+}
+.free .shade { background: linear-gradient(#031e277d, transparent 20%, transparent 75%, #031e27df) }
+header, footer {
+  position: fixed; left: var(--edge); right: var(--edge); display: flex;
+  align-items: center; gap: 28px; font-size: 15px; pointer-events: none;
+}
+header { top: clamp(18px, 4vh, 56px) }
+header a, button, summary { pointer-events: auto }
+.brand, .pill, .time, .eyebrow, nav, .next, .tools { display: flex; align-items: center; gap: 10px }
+.brand { margin-right: auto; font-size: 20px; font-weight: 750; letter-spacing: -0.04em }
+.pill, .next { border-radius: 40px; padding: 12px 21px; background: var(--paper); color: var(--ink) }
+.pill:hover, .next:hover, .pin:hover { color: var(--ink); background: var(--sun) }
+article { position: fixed; left: var(--edge); top: 50%; transform: translateY(-50%); width: min(33vw, 640px) }
+article p { max-width: 39ch; text-shadow: 0 1px 5px #102f37aa }
+.eyebrow { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.18em; color: var(--sun) }
+.eyebrow span { width: 36px; border-top: 2px solid }
+.next { background: var(--sun); padding: 13px 22px; gap: 20px }
+.next span { font: 24px/1 Georgia, serif }
+.next:hover { background: white }
+.pin {
+  position: fixed; top: 0; left: 0; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--paper); color: var(--ink); font-size: 30px; line-height: 1;
+  border: 1px solid #fff; box-shadow: 0 0 0 7px #ffffff42, 0 2px 9px #10293466;
+}
+footer { bottom: 4vh; justify-content: space-between }
+nav { gap: 0 }
+nav button { text-align: left; padding: 12px 32px 12px 0; position: relative; border-top: 2px solid #ffffff5c }
+nav button[aria-current] { border-color: var(--sun) }
+nav button span { margin-right: 5px; font-variant-numeric: tabular-nums }
+nav button[aria-current] span, .time svg { color: var(--sun) }
+.time { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 18px }
+.tools { gap: 16px; flex-wrap: wrap }
+.tools button { padding: 10px 15px; border: 1px solid; border-radius: 40px }
+.tools span { font-size: 14px; max-width: 38ch }
+dialog { padding: 32px; width: min(440px, 90vw); color: var(--ink); background: var(--paper); border: none; border-radius: 22px }
+dialog::backdrop { background: #041d2799 }
+dialog .eyebrow { color: #80600e }
+dialog h2 { font-size: 42px }
+dialog .pill { background: var(--ink); color: white }
+html:has(dialog[open]) { overflow: hidden }
+.reading { max-width: 740px; margin: auto; padding: 6vh var(--edge) 12vh }
+.reading .eyebrow { margin-top: 12vh }
+.reading section { padding: 36px 0; border-top: 1px solid #ffffff60 }
+.reading small, .reading summary { color: var(--sun); font-weight: 700 }
+.reading summary { cursor: pointer; margin-bottom: 12px }
+@media (orientation: portrait) {
+  :root { --edge: 5vw }
+  .shade { background: linear-gradient(#092b3c91, transparent 21%, transparent 45%, #041f29c9 65%, #041f29eb) }
+  header { gap: 12px; font-size: 13px }
+  .brand { font-size: 15px; line-height: 1.05; max-width: 102px; gap: 6px }
+  .brand svg { width: 32px; flex: none }
+  .pill { gap: 5px; padding: 11px 12px }
+  article { top: auto; bottom: 13vh; transform: none; width: 90vw }
+  h1, h2 { font-size: clamp(38px, 10.6vw, 67px) }
+  article p { max-width: 100%; font-size: 16px; line-height: 1.35; margin-bottom: 14px }
+  .eyebrow { font-size: 10px }
+  .next { padding: 10px 18px; font-size: 14px }
+  footer { bottom: 2vh; gap: 0; font-size: 14px }
+  nav { width: 100% }
+  nav button { flex: 1; padding-right: 0 }
+  .time { position: fixed; top: 84px; right: var(--edge); background: #092b3cbf; border-radius: 24px; font-size: 14px; padding: 5px 10px }
+  .tools { gap: 8px }
+  .tools span { max-width: none }
+  .free .shade { background: linear-gradient(#041f29a8, transparent 24%, transparent 60%, #041f29ed) }
+  @media (max-height: 690px) {
+    article { bottom: 64px }
+    article p { font-size: 14px; margin: 6px 0 9px }
+    .eyebrow { font-size: 9px }
+    .time { top: 69px }
+    header { gap: 6px; font-size: 12px; top: 12px }
+    footer { bottom: 6px; font-size: 12px }
+    .pill { padding: 9px }
+  }
+}
+@media (orientation: landscape) and (max-height: 600px) {
+  header, footer { font-size: 12px; gap: 14px }
+  header { top: 8px }
+  footer { bottom: 2px }
+  .brand { font-size: 16px }
+  .pill, .next, .tools button { padding: 7px 12px }
+  nav button { padding: 8px 18px 8px 0 }
+  article { width: 38vw }
+  article h1 { font-size: min(6vw, 10vh) }
+  article p, .next, .tools span { font-size: 13px; line-height: 1.2; margin-bottom: 8px }
+  .eyebrow { font-size: 10px }
+  .tools span { max-width: 31ch }
+}
